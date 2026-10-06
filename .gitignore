@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+results/logs/*.json
+.env
+# Keep the supplied research dataset in the packaged repository.
+# For GitHub, use Git LFS or download it separately if repository size is a concern.
