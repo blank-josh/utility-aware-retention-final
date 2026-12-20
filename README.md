@@ -1,4 +1,17 @@
+<div align="center">
+
 # Utility-Aware Telemetry Retention: Experimental Protocol
+
+### A project exploring practical engineering and software solutions.
+
+> Research protocol and reproducibility checklist for evaluating retention policies in bounded telemetry buffers.
+
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![Research](https://img.shields.io/badge/Type-Experimental%20Research-6A5ACD)](#experimental-protocol) [![IoT](https://img.shields.io/badge/Domain-IoT%20Telemetry-0F9D58)](#dataset-and-experimental-design)
+
+[Overview](#overview) • [Methodology](README_EXPERIMENTS.md) • [Experiment Checklist](EXPERIMENT_CHECKLIST.md) • [Setup](#getting-started)
+
+</div>
+lity-Aware Telemetry Retention: Experimental Protocol
 
 > Research protocol and reproducibility checklist for evaluating retention policies in bounded telemetry buffers.
 
